@@ -1,4 +1,4 @@
-## ### ### # Bem vindo AeroclubeManager wiki!
+## Bem vindo AeroclubeManager wiki!
 
 AeroclubeManager é uma aplicação MVC desenvolvida em ASP.NET Core para gerenciar aeroclubes. O sistema inclui gerenciamento de usuários, aeronaves, escolas de aviação e voos. Utiliza Entity Framework Core para acesso ao banco de dados.
 
